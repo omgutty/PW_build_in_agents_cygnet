@@ -1,25 +1,60 @@
-https://playwright.dev/docs/test-agents
+# Specs
 
-Creating the agent planner, generater, healer build in agent of pw
+This is a directory for test plans.
 
-1. npx install playwright@late 
-2. npx playwright init-agens --loop for 
-Start with adding Playwright Test Agent definitions to your project using the init-agents command. These definitions should be regenerated whenever Playwright is updated to pick up new tools and instructions.
+prompt- selected seed, and set as planer agent. 
 
-3. if we want to run the test plan for specific page, first navigate to that page via automation script, 
-when you give prompt to generate a TP, first see.spec.ts will execute and 
+Explore cygnet.one app interface, create a testplan wiht basic operatios. 
 
-seed.spec.ts is a context file 
---------
-control+shit+p
-MCP- open user configuration 
+-----
+Perfect! I've successfully explored the Cygnet.one website and created a comprehensive test plan. Here's what I've accomplished:
 
-mcp.json should have mcp of playwright . 
+Test Plan Summary
+Test Plan File: cygnet-test-plan.md
 
-------
-To start mcp server manually 
-npx -y @playwright/mcp@latest
+Coverage Areas:
+Navigation and Menu Operations (3 tests)
 
-------
-makre sure browsers are installed. 
-npx playwright install
+Primary menu accessibility (About, Products, Solutions, Services, Partners, Resources)
+Top navigation links and logo
+Region selector dropdown functionality
+Contact Form Operations (5 tests)
+
+Form field verification
+Valid data submission
+Missing required fields validation
+Invalid email format handling
+Terms & Conditions requirements
+Policy links functionality
+Page Content and Links (6 tests)
+
+Hero section and main product links
+Product showcase sections
+COSMOS framework section
+Partnerships section
+Resources section (eBooks, Blogs, Webinars, Case Studies)
+Footer content and contact information
+Footer Menu Navigation (1 test)
+
+Product category links and subcategories
+Responsive Design (2 tests)
+
+Desktop layout verification
+Form layout verification
+External Navigation (2 tests)
+
+External product links
+Link behavior and context
+The test plan includes 15 comprehensive test suites with 30+ individual test scenarios covering happy paths, edge cases, error handling, and validation requirements. All tests are structured with clear steps and expected outcomes for easy execution by any QA team member.
+
+Claude Haiku 4.5 • 24.6 credits
+
+----
+
+
+second prompt;
+
+add tests for #### 1.1. Verify primary navigation menu items are accessible
+
+-------
+
