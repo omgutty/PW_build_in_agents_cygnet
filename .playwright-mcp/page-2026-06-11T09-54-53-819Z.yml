@@ -1,0 +1,1139 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - list [ref=e6]:
+      - listitem [ref=e7]:
+        - link "Cygnet IRP" [ref=e8] [cursor=pointer]:
+          - /url: https://www.cygnetirp.in/
+      - listitem [ref=e9]:
+        - link "Glib.ai" [ref=e10] [cursor=pointer]:
+          - /url: https://glib.ai/
+      - listitem [ref=e11]:
+        - link "IFSCA" [ref=e12] [cursor=pointer]:
+          - /url: https://www.cygnetifsc.com/
+      - listitem [ref=e13]:
+        - combobox [ref=e14]:
+          - option "Global"
+          - option "APAC" [selected]
+          - option "Middle East"
+          - option "UK/EU"
+          - option "Africa"
+          - option "North America"
+    - navigation [ref=e15]:
+      - generic [ref=e17]:
+        - link "Cygnet.One" [ref=e19] [cursor=pointer]:
+          - /url: https://www.cygnet.one
+          - img "Cygnet.One" [ref=e20]
+        - generic [ref=e21]:
+          - navigation "Primary menu" [ref=e23]:
+            - list [ref=e25]:
+              - listitem [ref=e26]:
+                - generic [ref=e27] [cursor=pointer]: About
+              - listitem [ref=e28]:
+                - generic [ref=e29] [cursor=pointer]: Products
+              - listitem [ref=e30]:
+                - generic [ref=e31] [cursor=pointer]: Solutions
+              - listitem [ref=e32]:
+                - generic [ref=e33] [cursor=pointer]: Services
+              - listitem [ref=e34]:
+                - generic [ref=e35] [cursor=pointer]: Partners
+              - listitem [ref=e36]:
+                - generic [ref=e37] [cursor=pointer]: Resources
+          - img [ref=e39] [cursor=pointer]
+        - link "Get Started" [ref=e42] [cursor=pointer]:
+          - /url: "#contactus"
+  - generic [ref=e1068]:
+    - generic:
+      - list [ref=e1124]:
+        - listitem [ref=e1125]:
+          - link "Cygnet Tax" [ref=e1126] [cursor=pointer]:
+            - /url: https://www.cygnet.one/products/cygnet-tax/
+        - listitem [ref=e1127]:
+          - link "GST Compliance" [ref=e1128] [cursor=pointer]:
+            - /url: https://www.cygnet.one/products/cygnet-tax/gst-compliance/
+          - generic [ref=e1129]: Unified GST platform for filing, e-Inv, e-Way bills, IMS, ISD & more
+        - listitem [ref=e1130]:
+          - link "e-Invoicing" [ref=e1131] [cursor=pointer]:
+            - /url: https://www.cygnet.one/products/e-invoicing/india/
+          - generic [ref=e1132]: IRP-integrated e-Invoicing with real-time validation
+        - listitem [ref=e1133]:
+          - link "Direct Taxation" [ref=e1134] [cursor=pointer]:
+            - /url: https://www.cygnet.one/products/cygnet-tax/direct-tax-compliance/
+          - generic [ref=e1135]: Accurate direct tax compliance, filings, litigation, and assessments
+        - listitem [ref=e1136]:
+          - link "e-Way Bill" [ref=e1137] [cursor=pointer]:
+            - /url: https://www.cygnet.one/products/cygnet-tax/e-way-bill/
+          - generic [ref=e1138]: GST-compliant centralized e-Way Bill platform for scalable operations
+        - listitem [ref=e1139]:
+          - link "Litigation Management" [ref=e1140] [cursor=pointer]:
+            - /url: https://www.cygnet.one/products/litigation/
+          - generic [ref=e1141]: Centralized tax litigation tracking with alerts, tasks, and visibility
+        - listitem [ref=e1142]:
+          - link "Managed Services" [ref=e1143] [cursor=pointer]:
+            - /url: https://www.cygnet.one/products/cygnet-tax/managed-services/
+          - generic [ref=e1144]: End-to-end indirect tax compliance support by experts
+        - listitem [ref=e1145]:
+          - link "Input Service Distributor" [ref=e1146] [cursor=pointer]:
+            - /url: https://www.cygnet.one/products/cygnet-tax/input-service-distributor/
+          - generic [ref=e1147]: Automated ISD credit distribution and reporting
+        - listitem [ref=e1148]:
+          - link "Accounts Payable" [ref=e1149] [cursor=pointer]:
+            - /url: https://www.cygnet.one/products/accounts-payable/
+          - generic [ref=e1150]: Automate payables, validate GST data, and protect ITC
+        - listitem [ref=e1151]:
+          - link "Invoice Management System" [ref=e1152] [cursor=pointer]:
+            - /url: https://www.cygnet.one/products/cygnet-tax/invoice-management-system/
+          - generic [ref=e1153]: Centralized GST invoice validation, tracking, and control
+        - listitem [ref=e1154]:
+          - link "AI-Led ITC eligibility engine" [ref=e1155] [cursor=pointer]:
+            - /url: https://www.cygnet.one/products/cygnet-tax/ai-led-itc-eligibility/
+          - generic [ref=e1156]: AI-driven ITC eligibility & GST Classification to reduce inaccuracies
+        - listitem [ref=e1157]:
+          - link "Material Master Intelligence" [ref=e1158] [cursor=pointer]:
+            - /url: https://www.cygnet.one/products/cygnet-material-master-intelligence/
+          - generic [ref=e1159]: AI-enabled material data quality improvement to boost vendor efficiency and procurement performance.
+      - list [ref=e1248]:
+        - listitem [ref=e1249]:
+          - generic [ref=e1250] [cursor=pointer]: Data Analytics & AI
+          - list [ref=e1160]:
+            - listitem [ref=e1161]:
+              - link "Data Analytics & AI" [ref=e1162] [cursor=pointer]:
+                - /url: https://www.cygnet.one/services/data-analytics-ai/
+            - listitem [ref=e1163]:
+              - link "Data Engineering and Management" [ref=e1164] [cursor=pointer]:
+                - /url: https://www.cygnet.one/services/data-engineering-and-management/
+              - generic [ref=e1165]: Data engineering and management for smart, scalable systems
+            - listitem [ref=e1166]:
+              - link "Data Migration and Modernization" [ref=e1167] [cursor=pointer]:
+                - /url: https://www.cygnet.one/services/data-migration-and-modernization/
+              - generic [ref=e1168]: Data migration and modernization for future-ready platforms
+            - listitem [ref=e1169]:
+              - link "Insights Driven Business Transformation" [ref=e1170] [cursor=pointer]:
+                - /url: https://www.cygnet.one/services/insights-driven-business-transformation/
+              - generic [ref=e1171]: Insight-driven business transformation for faster decisions
+            - listitem [ref=e1172]:
+              - link "Business Analytics and Embedded AI" [ref=e1173] [cursor=pointer]:
+                - /url: https://www.cygnet.one/services/business-analytics-and-embedded-ai/
+              - generic [ref=e1174]: Business analytics and embedded AI for data-led growth
+        - listitem [ref=e1251]:
+          - generic [ref=e1252] [cursor=pointer]: Digital Engineering
+        - listitem [ref=e1253]:
+          - generic [ref=e1254] [cursor=pointer]: Quality Engineering
+        - listitem [ref=e1255]:
+          - generic [ref=e1256] [cursor=pointer]: Cloud Engineering
+        - listitem [ref=e1257]:
+          - generic [ref=e1258] [cursor=pointer]: Managed IT Services
+        - listitem [ref=e1259]:
+          - generic [ref=e1260] [cursor=pointer]: Cygnet TaxAssurance
+        - listitem [ref=e1261]:
+          - generic [ref=e1262] [cursor=pointer]: Amazon Web Services
+  - generic [ref=e43]:
+    - generic [ref=e48]:
+      - heading "Pave the way for Tax & Finance Transformation" [level=1] [ref=e49]:
+        - text: Pave the way for
+        - text: Tax & Finance Transformation
+      - list [ref=e51]:
+        - listitem [ref=e52]:
+          - link "Cygnet Tax" [ref=e53] [cursor=pointer]:
+            - /url: https://www.cygnet.one/products/cygnet-tax/
+        - listitem [ref=e54]:
+          - link "Global e-Invoicing" [ref=e55] [cursor=pointer]:
+            - /url: https://www.cygnet.one/products/cygnet-tax/e-invoicing/
+        - listitem [ref=e56]:
+          - link "Cygnet Vendor Post Box" [ref=e57] [cursor=pointer]:
+            - /url: https://www.cygnet.one/products/vendor-postbox/india/
+        - listitem [ref=e58]:
+          - link "Cygnet Finalyze" [ref=e59] [cursor=pointer]:
+            - /url: https://www.cygnet.one/products/cygnet-finalyze/
+        - listitem [ref=e60]:
+          - link "Cygnature" [ref=e61] [cursor=pointer]:
+            - /url: https://www.cygnet.one/products/cygnature/
+      - link "Connect with us" [ref=e63] [cursor=pointer]:
+        - /url: "#contactus"
+    - generic [ref=e65]:
+      - heading "Know Cygnet Up Close" [level=2] [ref=e67]:
+        - text: Know
+        - generic [ref=e68]: Cygnet
+        - text: Up Close
+      - generic [ref=e69]:
+        - generic [ref=e71]:
+          - list [ref=e74]:
+            - listitem [ref=e75]: Cygnet Tax
+            - listitem [ref=e76]: Cygnet Finalyze
+            - listitem [ref=e77]: Cygnet Vendor Post Box
+            - listitem [ref=e78]: Cygnature
+          - generic [ref=e79]:
+            - text: We build innovative products - hallmark of in-house digital engineering prowess
+            - generic [ref=e81] [cursor=pointer]: Explore More Products
+        - generic [ref=e84]: From AI-powered transformation to custom solutions, we cover it all
+        - generic [ref=e87]: Our services simplify complexity and unlock digital growth
+    - generic [ref=e89]:
+      - generic [ref=e90]:
+        - heading "Certified & Compliant:" [level=2] [ref=e91]:
+          - generic [ref=e92]: Certified
+          - text: "& Compliant:"
+        - heading "Committed to Quality, Trust, and Excellence." [level=3] [ref=e93]
+      - generic [ref=e95]:
+        - img "CMMI Level 5 Cygnet.One (Cygnet Infotech)" [ref=e98]
+        - img "SOC2 Certified" [ref=e101]
+        - img "HITRUST" [ref=e104]
+        - img "EU GDPR" [ref=e107]
+        - img "DUNS Registered" [ref=e110]
+        - img "IOS 27001" [ref=e113]
+        - img "IOS 9001" [ref=e116]
+    - generic [ref=e118]:
+      - generic [ref=e119]:
+        - 'heading "Cygnet COSMOS : Explore the Universe of Cygnet.One!" [level=2] [ref=e120]':
+          - text: Cygnet
+          - generic [ref=e121]: COSMOS
+          - text: ": Explore the Universe of Cygnet.One!"
+        - heading "Our COSMOS framework fosters collaboration, innovation, and transformation, driving businesses to the next orbit of growth." [level=3] [ref=e122]
+      - generic [ref=e123]:
+        - generic [ref=e125]:
+          - img [ref=e127]
+          - generic [ref=e135]:
+            - heading "Co-Ideate" [level=3] [ref=e137]
+            - paragraph [ref=e139]: Fostering a culture of innovation through strategic ideation and feasibility studies.
+        - generic [ref=e141]:
+          - img [ref=e143]
+          - generic [ref=e151]:
+            - heading "Co-Create" [level=3] [ref=e153]
+            - paragraph [ref=e155]: Building solutions collaboratively using pre-vetted ecosystems and accelerators.
+        - generic [ref=e157]:
+          - img [ref=e159]
+          - generic [ref=e171]:
+            - heading "Co-Innovate" [level=3] [ref=e173]
+            - paragraph [ref=e175]: Driving out-of-the-box solutions with our Launchpad and pre-built assets.
+        - generic [ref=e177]:
+          - img [ref=e179]
+          - generic [ref=e194]:
+            - heading "Co-Evolve" [level=3] [ref=e196]
+            - paragraph [ref=e198]: Enabling growth through community, forums, and collaborative ecosystems
+    - link "Learn More" [ref=e203] [cursor=pointer]:
+      - /url: https://www.cygnet.one/overview/#cosmos
+      - text: Learn More
+    - generic [ref=e205]:
+      - heading "Our Partnerships & Success Stories" [level=2] [ref=e207]:
+        - text: Our
+        - generic [ref=e208]: Partnerships
+        - text: "&"
+        - text: Success Stories
+      - generic [ref=e209]:
+        - paragraph [ref=e211]: We’ve partnered with leading enterprises worldwide to deliver innovative solutions and measurable success. Together, we drive impactful outcomes that transform businesses and industries.
+        - generic [ref=e212]:
+          - list [ref=e213]:
+            - generic [ref=e215]:
+              - listitem [ref=e217]:
+                - img "Partnerships Logo" [ref=e218]
+              - listitem [ref=e220]:
+                - img "Partnerships Logo" [ref=e221]
+              - listitem [ref=e223]:
+                - img "Partnerships Logo" [ref=e224]
+              - listitem [ref=e226]:
+                - img "Partnerships Logo" [ref=e227]
+              - listitem [ref=e229]:
+                - img "Partnerships Logo" [ref=e230]
+              - listitem [ref=e232]:
+                - img "Partnerships Logo" [ref=e233]
+              - listitem [ref=e235]:
+                - img "Partnerships Logo" [ref=e236]
+          - list [ref=e237]:
+            - generic [ref=e239]:
+              - listitem [ref=e241]:
+                - img "Partnerships Logo" [ref=e242]
+              - listitem [ref=e244]:
+                - img "Partnerships Logo" [ref=e245]
+              - listitem [ref=e247]:
+                - img "Partnerships Logo" [ref=e248]
+              - listitem [ref=e250]:
+                - img "Partnerships Logo" [ref=e251]
+              - listitem [ref=e253]:
+                - img "Partnerships Logo" [ref=e254]
+              - listitem [ref=e256]:
+                - img "Partnerships Logo" [ref=e257]
+              - listitem [ref=e259]:
+                - img "Partnerships Logo" [ref=e260]
+          - list [ref=e261]:
+            - generic [ref=e263]:
+              - listitem [ref=e265]:
+                - img "Partnerships Logo" [ref=e266]
+              - listitem [ref=e268]:
+                - img "Partnerships Logo" [ref=e269]
+              - listitem [ref=e271]:
+                - img "Partnerships Logo" [ref=e272]
+              - listitem [ref=e274]:
+                - img "Partnerships Logo" [ref=e275]
+              - listitem [ref=e277]:
+                - img "Partnerships Logo" [ref=e278]
+              - listitem [ref=e280]:
+                - img "Partnerships Logo" [ref=e281]
+              - listitem [ref=e283]:
+                - img "Partnerships Logo" [ref=e284]
+        - link:
+          - /url: ""
+        - generic [ref=e285]:
+          - link:
+            - /url: ""
+          - link "Become a Partner" [ref=e286] [cursor=pointer]:
+            - /url: https://www.cygnet.one/partner-program/
+    - generic [ref=e288]:
+      - generic [ref=e290]:
+        - generic [ref=e291]: Case Study
+        - heading "Revolutionized a Textile Industry leaders’s Business Operations with a Comprehensive Data Management Strategy" [level=2] [ref=e292]
+        - link "Read Case Study" [ref=e293] [cursor=pointer]:
+          - /url: https://www.cygnet.one/client-success/revolutionized-business-operations-with-data-management-strategy/
+      - generic [ref=e294]:
+        - list [ref=e295]:
+          - listitem [ref=e296]:
+            - img "Client Testimonial" [ref=e298]
+            - generic [ref=e300]:
+              - generic [ref=e301]: TESTIMONIAL
+              - paragraph [ref=e302]: We faced significant challenges with reconciliations and managing multi-state registrations, but Cygnet exceeded our expectations. Within just 15 days, their team not only resolved these issues but also implemented an AI-powered solution that boosted our reconciliation accuracy from 80% to…
+              - link "Read Full Story" [ref=e303] [cursor=pointer]:
+                - /url: javascript:void(0);
+        - list [ref=e304]:
+          - listitem [ref=e305]:
+            - img "Client Testimonial" [ref=e307]
+            - generic [ref=e309]:
+              - generic [ref=e310]: TESTIMONIAL
+              - paragraph [ref=e311]: Axis securities limited is using the Cygnet Tax software for GST e-Invoicing & return filling activities since December 2020. It has been very useful & time effective as far as our experience is concerned in terms of implementation and day-to-day…
+              - link "Read Full Story" [ref=e312] [cursor=pointer]:
+                - /url: javascript:void(0);
+    - generic [ref=e318]:
+      - generic [ref=e320]:
+        - img "IMDA" [ref=e322]
+        - generic [ref=e323]: IMDA
+        - generic [ref=e324]: Accredited Access Point in Singapore
+      - generic [ref=e326]:
+        - img [ref=e328]
+        - generic [ref=e335]: BOSA
+        - generic [ref=e336]: registered E-Invoice Compliant software in Belgium
+      - generic [ref=e338]:
+        - img [ref=e340]
+        - generic [ref=e347]: HMRC
+        - generic [ref=e348]: Recognized VAT platform in UK
+      - generic [ref=e350]:
+        - img [ref=e352]
+        - generic [ref=e361]: GSP
+        - generic [ref=e362]: Authorized by GSTN
+      - generic [ref=e364]:
+        - img [ref=e366]
+        - generic [ref=e375]: IRP
+        - generic [ref=e376]: Authorized by GSTN
+      - generic [ref=e378]:
+        - img [ref=e380]
+        - generic [ref=e403]: MDEC
+        - generic [ref=e404]: Certified solution provider
+      - generic [ref=e406]:
+        - img "Peppol" [ref=e408]
+        - generic [ref=e409]: PEPPOL
+        - generic [ref=e410]: Certified solution provider
+      - generic [ref=e412]:
+        - img "Peppol" [ref=e414]
+        - generic [ref=e415]: PEPPOL
+        - generic [ref=e416]: Certified for Access Point & SMP in UAE
+      - generic [ref=e418]:
+        - img "MOF" [ref=e420]
+        - generic [ref=e421]: MOF
+        - generic [ref=e422]: Pre-Approved UAE e-Invoice Solution Provider
+      - generic [ref=e424]:
+        - img [ref=e426]
+        - generic [ref=e432]: FTA
+        - generic [ref=e433]: recognized Muwafaq
+      - generic [ref=e435]:
+        - img [ref=e437]
+        - generic [ref=e443]: FTA
+        - generic [ref=e444]: Recognized VAT platform in UAE
+      - generic [ref=e446]:
+        - img [ref=e448]
+        - generic [ref=e482]: ZATCA
+        - generic [ref=e483]: Recognized e-Invoicing service provider
+      - generic [ref=e485]:
+        - img "IMDA" [ref=e487]
+        - generic [ref=e488]: IMDA
+        - generic [ref=e489]: Accredited Access Point in Singapore
+      - generic [ref=e491]:
+        - img [ref=e493]
+        - generic [ref=e500]: BOSA
+        - generic [ref=e501]: registered E-Invoice Compliant software in Belgium
+      - generic [ref=e503]:
+        - img [ref=e505]
+        - generic [ref=e512]: HMRC
+        - generic [ref=e513]: Recognized VAT platform in UK
+      - generic [ref=e515]:
+        - img [ref=e517]
+        - generic [ref=e526]: GSP
+        - generic [ref=e527]: Authorized by GSTN
+      - generic [ref=e529]:
+        - img [ref=e531]
+        - generic [ref=e540]: IRP
+        - generic [ref=e541]: Authorized by GSTN
+      - generic [ref=e543]:
+        - img [ref=e545]
+        - generic [ref=e568]: MDEC
+        - generic [ref=e569]: Certified solution provider
+      - generic [ref=e571]:
+        - img "Peppol" [ref=e573]
+        - generic [ref=e574]: PEPPOL
+        - generic [ref=e575]: Certified solution provider
+      - generic [ref=e577]:
+        - img "Peppol" [ref=e579]
+        - generic [ref=e580]: PEPPOL
+        - generic [ref=e581]: Certified for Access Point & SMP in UAE
+      - generic [ref=e583]:
+        - img "MOF" [ref=e585]
+        - generic [ref=e586]: MOF
+        - generic [ref=e587]: Pre-Approved UAE e-Invoice Solution Provider
+      - generic [ref=e589]:
+        - img [ref=e591]
+        - generic [ref=e597]: FTA
+        - generic [ref=e598]: recognized Muwafaq
+      - generic [ref=e600]:
+        - img [ref=e602]
+        - generic [ref=e608]: FTA
+        - generic [ref=e609]: Recognized VAT platform in UAE
+      - generic [ref=e611]:
+        - img [ref=e613]
+        - generic [ref=e647]: ZATCA
+        - generic [ref=e648]: Recognized e-Invoicing service provider
+    - generic [ref=e650]:
+      - heading "Access Resources" [level=2] [ref=e652]:
+        - text: Access
+        - generic [ref=e653]: Resources
+      - generic [ref=e654]:
+        - generic [ref=e656]:
+          - img "eBook" [ref=e658]
+          - generic [ref=e659]:
+            - link "eBook" [ref=e661] [cursor=pointer]:
+              - /url: https://www.cygnet.one/ebooks/
+            - heading "Recommendations of 53rd GST Council Meeting Dated 23th June 2024" [level=2] [ref=e662]:
+              - link "Recommendations of 53rd GST Council Meeting Dated 23th June 2024" [ref=e663] [cursor=pointer]:
+                - /url: https://www.cygnet.one/ebooks/recommendations-of-53rd-gst-council-meeting-dated-23th-june-2024/
+            - link "Full Story" [ref=e664] [cursor=pointer]:
+              - /url: https://www.cygnet.one/ebooks/recommendations-of-53rd-gst-council-meeting-dated-23th-june-2024/
+        - generic [ref=e667]:
+          - link "Blog" [ref=e669] [cursor=pointer]:
+            - /url: https://www.cygnet.one/blog/
+          - heading "GSTN releases a new advisory on archival of the return…" [level=2] [ref=e670]:
+            - link "GSTN releases a new advisory on archival of the return…" [ref=e671] [cursor=pointer]:
+              - /url: https://www.cygnet.one/blog/gstn-releases-a-new-advisory-on-archival-of-the-return-filing-data-on-the-gstn-portal/
+          - link "Full Story" [ref=e672] [cursor=pointer]:
+            - /url: https://www.cygnet.one/blog/gstn-releases-a-new-advisory-on-archival-of-the-return-filing-data-on-the-gstn-portal/
+        - generic [ref=e675]:
+          - link "Blog" [ref=e677] [cursor=pointer]:
+            - /url: https://www.cygnet.one/blog/
+          - heading "Hyperautomation - Role In Taxation With Different Technologies" [level=2] [ref=e678]:
+            - link "Hyperautomation - Role In Taxation With Different Technologies" [ref=e679] [cursor=pointer]:
+              - /url: https://www.cygnet.one/blog/hyperautomation-role-in-taxation-with-different-technologies/
+          - link "Full Story" [ref=e680] [cursor=pointer]:
+            - /url: https://www.cygnet.one/blog/hyperautomation-role-in-taxation-with-different-technologies/
+        - generic [ref=e682]:
+          - img "Webinar" [ref=e684]
+          - generic [ref=e685]:
+            - link "Webinar" [ref=e687] [cursor=pointer]:
+              - /url: https://www.cygnet.one/webinar/
+            - 'heading "Mastering GST Compliance: How to Adopt the New Invoice Management…" [level=2] [ref=e688]':
+              - 'link "Mastering GST Compliance: How to Adopt the New Invoice Management…" [ref=e689] [cursor=pointer]':
+                - /url: https://www.cygnet.one/webinar/mastering-gst-compliance-how-to-adopt-the-new-invoice-management-system/
+            - link "Full Story" [ref=e690] [cursor=pointer]:
+              - /url: https://www.cygnet.one/webinar/mastering-gst-compliance-how-to-adopt-the-new-invoice-management-system/
+        - generic [ref=e692]:
+          - img "Blog" [ref=e694]
+          - generic [ref=e695]:
+            - link "Blog" [ref=e697] [cursor=pointer]:
+              - /url: https://www.cygnet.one/blog/
+            - heading "What is an Invoice Management System under the GST" [level=2] [ref=e698]:
+              - link "What is an Invoice Management System under the GST" [ref=e699] [cursor=pointer]:
+                - /url: https://www.cygnet.one/blog/what-is-an-invoice-management-system-under-the-gst/
+            - paragraph [ref=e701]: Read this blog to know everything about Invoice Management System, a vital feature in the GST framework.
+            - link "Full Story" [ref=e702] [cursor=pointer]:
+              - /url: https://www.cygnet.one/blog/what-is-an-invoice-management-system-under-the-gst/
+    - generic [ref=e705]:
+      - generic [ref=e708]:
+        - heading "Leading with Purpose" [level=2] [ref=e710]:
+          - text: Leading with
+          - generic [ref=e711]: Purpose
+        - paragraph [ref=e712]: At Cygnet.One, every partnership starts with innovation. From idea to execution, we guide our clients as trusted partners, crafting cutting-edge products and tailored solutions to realize their full potential.
+        - paragraph [ref=e713]: We believe technology can empower lives worldwide. Our vision is to create solutions that drive positive change across industries and communities. Our work is grounded in trust—our clients’ trust, our team’s dedication, and the impact on the communities we serve.
+        - paragraph [ref=e714]: Driven by core values of customer centricity, fearless creativity, quality excellence, and entrepreneurial spirit, Cygnet.One is building the future through trusted partnerships.
+        - link "Learn More" [ref=e716] [cursor=pointer]:
+          - /url: https://www.cygnet.one/overview/
+      - generic [ref=e718]:
+        - text: ...
+        - paragraph [ref=e719]: We aim to engineer digital solutions that drive real-world impact. At Cygnet.one, we don’t just develop products—we solve problems
+        - generic [ref=e720]:
+          - generic [ref=e721]: Niraj Hutheesing
+          - paragraph [ref=e722]: Founder & MD, Cygnet.One
+  - generic [ref=e725]:
+    - generic [ref=e726]:
+      - heading "Let’s level up your Business Together!" [level=2] [ref=e727]:
+        - text: Let’s level up your
+        - generic [ref=e728]: Business
+        - text: Together!
+      - paragraph [ref=e729]: The more you engage, the better you will realize our role in the digital transformation journey of your business
+    - generic [ref=e731]:
+      - generic [ref=e732]:
+        - status
+        - list
+      - form "Contact form" [ref=e733]:
+        - generic [ref=e734]:
+          - paragraph [ref=e736]:
+            - generic [ref=e737]:
+              - text: Name
+              - superscript: "*"
+            - textbox "Your Name" [ref=e739]
+          - paragraph [ref=e741]:
+            - generic [ref=e742]:
+              - text: Email
+              - superscript: "*"
+            - textbox "Your Email" [ref=e744]
+        - paragraph [ref=e747]:
+          - generic [ref=e748]:
+            - text: Company Name
+            - superscript: "*"
+          - textbox "Your Company Name" [ref=e750]
+        - generic [ref=e751]:
+          - paragraph [ref=e753]:
+            - generic [ref=e754]: Phone Number
+            - textbox "Your Number" [ref=e756]
+          - paragraph [ref=e758]:
+            - generic [ref=e759]:
+              - text: Country
+              - superscript: "*"
+            - combobox [ref=e761]:
+              - option "Your Country" [selected]
+              - option "Afghanistan"
+              - option "Albania"
+              - option "Algeria"
+              - option "American Samoa"
+              - option "Andorra"
+              - option "Angola"
+              - option "Anguilla"
+              - option "Antigua and Barbuda"
+              - option "Argentina"
+              - option "Armenia"
+              - option "Armenia"
+              - option "Aruba"
+              - option "Australia"
+              - option "Austria"
+              - option "Azerbaijan"
+              - option "Azerbaijan"
+              - option "Bahamas"
+              - option "Bahrain"
+              - option "Bangladesh"
+              - option "Barbados"
+              - option "Belarus"
+              - option "Belgium"
+              - option "Belize"
+              - option "Benin"
+              - option "Bermuda"
+              - option "Bhutan"
+              - option "Bolivia"
+              - option "Bonaire"
+              - option "Bosnia and Herzegovina"
+              - option "Botswana"
+              - option "Bouvet Island (Bouvetoya)"
+              - option "Brazil"
+              - option "British Indian Ocean Territory (Chagos Archipelago)"
+              - option "British Virgin Islands"
+              - option "Brunei Darussalam"
+              - option "Bulgaria"
+              - option "Burkina Faso"
+              - option "Burundi"
+              - option "Canada"
+              - option "Cambodia"
+              - option "Cameroon"
+              - option "Cape Verde"
+              - option "Cayman Islands"
+              - option "Central African Republic"
+              - option "Chad"
+              - option "Chile"
+              - option "China"
+              - option "Christmas Island"
+              - option "Cocos (Keeling) Islands"
+              - option "Colombia"
+              - option "Comoros"
+              - option "Congo"
+              - option "Congo"
+              - option "Cook Islands"
+              - option "Costa Rica"
+              - option "Cote d'Ivoire"
+              - option "Croatia"
+              - option "Cuba"
+              - option "Curaçao"
+              - option "Cyprus"
+              - option "Cyprus"
+              - option "Czech Republic"
+              - option "Denmark"
+              - option "Djibouti"
+              - option "Dominica"
+              - option "Dominican Republic"
+              - option "Ecuador"
+              - option "Egypt"
+              - option "El Salvador"
+              - option "Equatorial Guinea"
+              - option "Eritrea"
+              - option "Estonia"
+              - option "Ethiopia"
+              - option "Falkland Islands (Malvinas)"
+              - option "Faroe Islands"
+              - option "Fiji"
+              - option "Finland"
+              - option "France"
+              - option "French Guiana"
+              - option "French Polynesia"
+              - option "French Southern Territories"
+              - option "Gabon"
+              - option "Gambia"
+              - option "Georgia"
+              - option "Georgia"
+              - option "Germany"
+              - option "Ghana"
+              - option "Gibraltar"
+              - option "Greece"
+              - option "Greenland"
+              - option "Grenada"
+              - option "Guadeloupe"
+              - option "Guam"
+              - option "Guatemala"
+              - option "Guernsey"
+              - option "Guinea"
+              - option "Guinea-Bissau"
+              - option "Guyana"
+              - option "Haiti"
+              - option "Heard Island and McDonald Islands"
+              - option "Holy See (Vatican City State)"
+              - option "Honduras"
+              - option "Hong Kong"
+              - option "Hungary"
+              - option "Iceland"
+              - option "India"
+              - option "Indonesia"
+              - option "Iran"
+              - option "Iraq"
+              - option "Ireland"
+              - option "Isle of Man"
+              - option "Israel"
+              - option "Italy"
+              - option "Jamaica"
+              - option "Japan"
+              - option "Jersey"
+              - option "Jordan"
+              - option "Kazakhstan"
+              - option "Kazakhstan"
+              - option "Kenya"
+              - option "Kiribati"
+              - option "Korea"
+              - option "Korea"
+              - option "Kuwait"
+              - option "Kyrgyz Republic"
+              - option "Lao People's Democratic Republic"
+              - option "Latvia"
+              - option "Lebanon"
+              - option "Lesotho"
+              - option "Liberia"
+              - option "Libyan Arab Jamahiriya"
+              - option "Liechtenstein"
+              - option "Lithuania"
+              - option "Luxembourg"
+              - option "Macao"
+              - option "Macedonia"
+              - option "Madagascar"
+              - option "Malawi"
+              - option "Malaysia"
+              - option "Maldives"
+              - option "Mali"
+              - option "Malta"
+              - option "Marshall Islands"
+              - option "Martinique"
+              - option "Mauritania"
+              - option "Mauritius"
+              - option "Mayotte"
+              - option "Mexico"
+              - option "Micronesia"
+              - option "Moldova"
+              - option "Monaco"
+              - option "Mongolia"
+              - option "Montenegro"
+              - option "Montserrat"
+              - option "Morocco"
+              - option "Mozambique"
+              - option "Myanmar"
+              - option "Namibia"
+              - option "Nauru"
+              - option "Nepal"
+              - option "Netherlands"
+              - option "Netherlands Antilles"
+              - option "New Caledonia"
+              - option "New Zealand"
+              - option "Nicaragua"
+              - option "Niger"
+              - option "Nigeria"
+              - option "Niue"
+              - option "Norfolk Island"
+              - option "Northern Mariana Islands"
+              - option "Norway"
+              - option "Oman"
+              - option "Pakistan"
+              - option "Palau"
+              - option "Palestinian Territory"
+              - option "Panama"
+              - option "Papua New Guinea"
+              - option "Paraguay"
+              - option "Peru"
+              - option "Philippines"
+              - option "Pitcairn Islands"
+              - option "Poland"
+              - option "Portugal"
+              - option "Puerto Rico"
+              - option "Qatar"
+              - option "Reunion"
+              - option "Romania"
+              - option "Russian Federation"
+              - option "Rwanda"
+              - option "Saint Barthelemy"
+              - option "Saint Helena"
+              - option "Saint Kitts and Nevis"
+              - option "Saint Lucia"
+              - option "Saint Martin"
+              - option "Saint Pierre and Miquelon"
+              - option "Saint Vincent and the Grenadines"
+              - option "Samoa"
+              - option "San Marino"
+              - option "Sao Tome and Principe"
+              - option "Saudi Arabia"
+              - option "Senegal"
+              - option "Serbia"
+              - option "Seychelles"
+              - option "Sierra Leone"
+              - option "Singapore"
+              - option "Sint Maarten (Netherlands)"
+              - option "Slovakia (Slovak Republic)"
+              - option "Slovenia"
+              - option "Solomon Islands"
+              - option "Somalia"
+              - option "South Africa"
+              - option "South Georgia & S. Sandwich Islands"
+              - option "Spain"
+              - option "Sri Lanka"
+              - option "Sudan"
+              - option "Suriname"
+              - option "Svalbard & Jan Mayen Islands"
+              - option "Swaziland"
+              - option "Sweden"
+              - option "Switzerland"
+              - option "Syrian Arab Republic"
+              - option "Taiwan"
+              - option "Tajikistan"
+              - option "Tanzania"
+              - option "Thailand"
+              - option "Timor-Leste"
+              - option "Togo"
+              - option "Tokelau"
+              - option "Tonga"
+              - option "Trinidad and Tobago"
+              - option "Tunisia"
+              - option "Turkey"
+              - option "Turkey"
+              - option "Turkmenistan"
+              - option "Turks and Caicos Islands"
+              - option "Tuvalu"
+              - option "U.S. Virgin Islands"
+              - option "U.S. Minor Outlying Islands"
+              - option "Uganda"
+              - option "Ukraine"
+              - option "United Arab Emirates"
+              - option "United Kingdom"
+              - option "United States"
+              - option "Uruguay"
+              - option "Uzbekistan"
+              - option "Vanuatu"
+              - option "Venezuela"
+              - option "Vietnam"
+              - option "Wallis and Futuna"
+              - option "Western Sahara"
+              - option "Yemen"
+              - option "Zambia"
+              - option "Zimbabwe"
+        - generic [ref=e762]:
+          - paragraph [ref=e764]:
+            - generic [ref=e765]:
+              - text: Offerings
+              - superscript: "*"
+            - combobox [ref=e767]:
+              - option "Select Offering Type" [selected]
+              - option "IT Services"
+              - option "Tax Transformation"
+              - option "Finance Transformation"
+              - option "Careers"
+          - paragraph [ref=e769]:
+            - generic [ref=e770]:
+              - text: Message
+              - superscript: "*"
+            - textbox "Details about your requirement" [ref=e772]
+        - generic [ref=e774]:
+          - paragraph [ref=e776]:
+            - generic [ref=e780]:
+              - checkbox "I agree to the Terms & Conditions and Privacy Policy and allow Cygnet One to contact me via email or phone call." [ref=e781]
+              - generic [ref=e782]: I agree to the Terms & Conditions and Privacy Policy and allow Cygnet One to contact me via email or phone call.
+            - generic [ref=e783]:
+              - text: I agree to the
+              - link "Terms & Conditions" [ref=e784] [cursor=pointer]:
+                - /url: https://www.cygnet.one/terms-conditions/
+              - text: and
+              - link "Privacy Policy" [ref=e785] [cursor=pointer]:
+                - /url: https://www.cygnet.one/privacy-policy/
+              - text: and allow Cygnet.One (and its group entities) to contact me via Promotional SMS / Email / WhatsApp / Phone Call.
+              - superscript [ref=e786]: "*"
+          - paragraph [ref=e788]:
+            - generic [ref=e792]:
+              - checkbox "I agree to receive occasional product updates and promotional messages from Cygnet.One (and its group entities) on WhatsApp / Email / SMS / Phone Call." [ref=e793]
+              - generic [ref=e794]: I agree to receive occasional product updates and promotional messages from Cygnet.One (and its group entities) on WhatsApp / Email / SMS / Phone Call.
+            - generic [ref=e795]: I agree to receive occasional product updates and promotional messages from Cygnet.One (and its group entities) on Promotional SMS / Email / WhatsApp / Phone Call.
+        - paragraph [ref=e798]:
+          - button "Submit" [ref=e799] [cursor=pointer]
+  - contentinfo [ref=e800]:
+    - generic [ref=e801]:
+      - generic [ref=e802]:
+        - generic [ref=e803]:
+          - generic [ref=e804]:
+            - img "cygnet.one" [ref=e806]
+            - generic [ref=e807]: Cygnet.One is a trusted global provider of technology-enabled business solutions, offering a comprehensive suite of services and products—including digital engineering, tax technology, automation, cloud, and fintech platforms—to help enterprises streamline operations, ensure compliance, and accelerate digital transformation across 35 countries.
+            - generic [ref=e808]:
+              - generic [ref=e809]:
+                - img [ref=e810]
+                - link "enquiry@cygnet.one" [ref=e812] [cursor=pointer]:
+                  - /url: mailto:enquiry@cygnet.one
+              - generic [ref=e813]:
+                - img [ref=e814]
+                - link "+91-63589-76018" [ref=e816] [cursor=pointer]:
+                  - /url: tel:+91-63589-76018
+          - generic [ref=e818]:
+            - link "Linkedin" [ref=e819] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/cygnet-one/
+              - img [ref=e820]
+            - link "Instagram" [ref=e823] [cursor=pointer]:
+              - /url: https://www.instagram.com/cygnet.one
+              - img [ref=e824]
+            - link "YouTube" [ref=e828] [cursor=pointer]:
+              - /url: https://www.youtube.com/@cygnet_one
+              - img [ref=e829]
+            - link "Enquiry Email" [ref=e832] [cursor=pointer]:
+              - /url: mailto:enquiry@cygnet.one
+              - img [ref=e833]
+          - generic [ref=e835]:
+            - paragraph [ref=e836]: Explore more about us
+            - link "Download Corporate Deck" [ref=e837] [cursor=pointer]:
+              - /url: https://www.cygnet.one/documents/CygnetOne%20Corporate.pdf
+        - list [ref=e841]:
+          - listitem [ref=e842]:
+            - link "Products" [ref=e843] [cursor=pointer]:
+              - /url: javascript:void(0)
+            - list [ref=e844]:
+              - listitem [ref=e845]:
+                - link "Tax Transformation" [ref=e846] [cursor=pointer]:
+                  - /url: "#"
+                - list [ref=e847]:
+                  - listitem [ref=e848]:
+                    - link "Cygnet Tax" [ref=e849] [cursor=pointer]:
+                      - /url: https://www.cygnet.one/products/cygnet-tax/
+                  - listitem [ref=e850]:
+                    - link "GST Filing Software" [ref=e851] [cursor=pointer]:
+                      - /url: https://www.cygnet.one/products/cygnet-tax/gst-compliance/
+                  - listitem [ref=e852]:
+                    - link "e-Invoicing" [ref=e853] [cursor=pointer]:
+                      - /url: https://www.cygnet.one/products/cygnet-tax/e-invoicing/
+                  - listitem [ref=e854]:
+                    - link "e-Way Bill Software" [ref=e855] [cursor=pointer]:
+                      - /url: https://www.cygnet.one/products/cygnet-tax/e-way-bill/
+                  - listitem [ref=e856]:
+                    - link "Direct Tax Compliance" [ref=e857] [cursor=pointer]:
+                      - /url: https://www.cygnet.one/products/cygnet-tax/direct-tax-compliance/
+                  - listitem [ref=e858]:
+                    - link "Managed Services" [ref=e859] [cursor=pointer]:
+                      - /url: https://www.cygnet.one/products/cygnet-tax/managed-services/
+                  - listitem [ref=e860]:
+                    - link "Vendor Management Software" [ref=e861] [cursor=pointer]:
+                      - /url: https://www.cygnet.one/products/cygnet-vendor-postbox/
+                  - listitem [ref=e862]:
+                    - link "Invoice Registration Portal" [ref=e863] [cursor=pointer]:
+                      - /url: https://www.cygnet.one/products/cygnet-irp/
+              - listitem [ref=e864]:
+                - link "Financial Transformation" [ref=e865] [cursor=pointer]:
+                  - /url: "#"
+                - list [ref=e866]:
+                  - listitem [ref=e867]:
+                    - link "GRC software" [ref=e868] [cursor=pointer]:
+                      - /url: https://www.cygnet.one/products/cygnet-finalyze/grc-score/
+                  - listitem [ref=e869]:
+                    - link "Cygnet BridgeCash" [ref=e870] [cursor=pointer]:
+                      - /url: https://www.cygnet.one/products/bridgecash/
+                  - listitem [ref=e871]:
+                    - link "Vendor Onboarding Software" [ref=e872] [cursor=pointer]:
+                      - /url: https://www.cygnet.one/product/cygnet-bridgeflow/
+              - listitem [ref=e873]:
+                - link "Automation Enablers" [ref=e874] [cursor=pointer]:
+                  - /url: "#"
+                - list [ref=e875]:
+                  - listitem [ref=e876]:
+                    - link "Digital Signature Solution" [ref=e877] [cursor=pointer]:
+                      - /url: https://www.cygnet.one/products/cygnature/
+                  - listitem [ref=e878]:
+                    - link "Codeless Automation Testing Tools" [ref=e879] [cursor=pointer]:
+                      - /url: https://www.cygnet.one/solutions/testingwhiz/
+                  - listitem [ref=e880]:
+                    - link "Robotic Process Automation" [ref=e881] [cursor=pointer]:
+                      - /url: https://www.cygnet.one/products/automationwhiz/
+          - listitem [ref=e882]:
+            - link "Services" [ref=e883] [cursor=pointer]:
+              - /url: javascript:void(0)
+            - list [ref=e884]:
+              - listitem [ref=e885]:
+                - link "Amazon Web Services" [ref=e886] [cursor=pointer]:
+                  - /url: "#"
+                - list [ref=e887]:
+                  - listitem [ref=e888]:
+                    - link "AWS services" [ref=e889] [cursor=pointer]:
+                      - /url: https://www.cygnet.one/cyber-security-aws/
+                  - listitem [ref=e890]:
+                    - link "Modernization and Migration" [ref=e891] [cursor=pointer]:
+                      - /url: https://www.cygnet.one/services/modernization-and-migration/
+                  - listitem [ref=e892]:
+                    - link "Gen AI" [ref=e893] [cursor=pointer]:
+                      - /url: https://www.cygnet.one/services/generative-ai/
+              - listitem [ref=e894]:
+                - link "Cloud Engineering" [ref=e895] [cursor=pointer]:
+                  - /url: "#"
+                - list [ref=e896]:
+                  - listitem [ref=e897]:
+                    - link "Cloud Engineering Services" [ref=e898] [cursor=pointer]:
+                      - /url: https://www.cygnet.one/services/cloud-engineering/
+                  - listitem [ref=e899]:
+                    - link "Cloud Strategy and Design" [ref=e900] [cursor=pointer]:
+                      - /url: https://www.cygnet.one/services/cloud-strategy-and-design/
+                  - listitem [ref=e901]:
+                    - link "Cloud Operations and Optimization" [ref=e902] [cursor=pointer]:
+                      - /url: https://www.cygnet.one/services/cloud-operations-and-optimization/
+                  - listitem [ref=e903]:
+                    - link "Cloud Native Development" [ref=e904] [cursor=pointer]:
+                      - /url: https://www.cygnet.one/services/cloud-native-development/
+                  - listitem [ref=e905]:
+                    - link "Cloud Migration & Modernization" [ref=e906] [cursor=pointer]:
+                      - /url: https://www.cygnet.one/services/cloud-migration-modernization/
+                  - listitem [ref=e907]:
+                    - link "Cloud for AI First" [ref=e908] [cursor=pointer]:
+                      - /url: https://www.cygnet.one/services/cloud-for-ai-first/
+              - listitem [ref=e909]:
+                - link "Data Analytics" [ref=e910] [cursor=pointer]:
+                  - /url: "#"
+                - list [ref=e911]:
+                  - listitem [ref=e912]:
+                    - link "Data Analytics Services" [ref=e913] [cursor=pointer]:
+                      - /url: https://www.cygnet.one/services/data-analytics-ai/
+                  - listitem [ref=e914]:
+                    - link "Data Engineering and Management" [ref=e915] [cursor=pointer]:
+                      - /url: https://www.cygnet.one/services/data-engineering-and-management/
+                  - listitem [ref=e916]:
+                    - link "Insights Driven Business Transformation" [ref=e917] [cursor=pointer]:
+                      - /url: https://www.cygnet.one/services/insights-driven-business-transformation/
+                  - listitem [ref=e918]:
+                    - link "Data Migration and Modernization" [ref=e919] [cursor=pointer]:
+                      - /url: https://www.cygnet.one/services/data-migration-and-modernization/
+                  - listitem [ref=e920]:
+                    - link "Business Analytics and Embedded AI" [ref=e921] [cursor=pointer]:
+                      - /url: https://www.cygnet.one/services/business-analytics-and-embedded-ai/
+              - listitem [ref=e922]:
+                - link "Digital Engineering" [ref=e923] [cursor=pointer]:
+                  - /url: "#"
+                - list [ref=e924]:
+                  - listitem [ref=e925]:
+                    - link "Digital Engineering Services" [ref=e926] [cursor=pointer]:
+                      - /url: https://www.cygnet.one/services/digital-engineering/
+                  - listitem [ref=e927]:
+                    - link "Technical Due Diligence" [ref=e928] [cursor=pointer]:
+                      - /url: https://www.cygnet.one/services/technical-due-diligence/
+                  - listitem [ref=e929]:
+                    - link "Product Engineering" [ref=e930] [cursor=pointer]:
+                      - /url: https://www.cygnet.one/services/product-engineering/
+                  - listitem [ref=e931]:
+                    - link "Hyperautomation" [ref=e932] [cursor=pointer]:
+                      - /url: https://www.cygnet.one/services/hyperautomation/
+                  - listitem [ref=e933]:
+                    - link "Application Modernization" [ref=e934] [cursor=pointer]:
+                      - /url: https://www.cygnet.one/services/application-modernization/
+                  - listitem [ref=e935]:
+                    - link "Enterprise Integration" [ref=e936] [cursor=pointer]:
+                      - /url: https://www.cygnet.one/services/enterprise-integration/
+              - listitem [ref=e937]:
+                - link "Quality Engineering" [ref=e938] [cursor=pointer]:
+                  - /url: "#"
+                - list [ref=e939]:
+                  - listitem [ref=e940]:
+                    - link "Quality Engineering Services" [ref=e941] [cursor=pointer]:
+                      - /url: https://www.cygnet.one/services/quality-engineering/
+                  - listitem [ref=e942]:
+                    - link "Test Consulting & Maturity Assessment" [ref=e943] [cursor=pointer]:
+                      - /url: https://www.cygnet.one/services/test-consulting-maturity-assessment/
+                  - listitem [ref=e944]:
+                    - link "Enterprise Application & Software Testing" [ref=e945] [cursor=pointer]:
+                      - /url: https://www.cygnet.one/services/enterprise-application-software-testing/
+                  - listitem [ref=e946]:
+                    - link "Data Transformation Testing" [ref=e947] [cursor=pointer]:
+                      - /url: https://www.cygnet.one/services/data-transformation-testing/
+                  - listitem [ref=e948]:
+                    - link "Business Assurance Testing" [ref=e949] [cursor=pointer]:
+                      - /url: https://www.cygnet.one/services/business-assurance-testing/
+              - listitem [ref=e950]:
+                - link "Managed IT" [ref=e951] [cursor=pointer]:
+                  - /url: "#"
+                - list [ref=e952]:
+                  - listitem [ref=e953]:
+                    - link "Managed IT Services" [ref=e954] [cursor=pointer]:
+                      - /url: https://www.cygnet.one/services/it-managed-services/
+                  - listitem [ref=e955]:
+                    - link "IT Strategy and Consulting" [ref=e956] [cursor=pointer]:
+                      - /url: https://www.cygnet.one/services/it-strategy-and-consulting/
+                  - listitem [ref=e957]:
+                    - link "Application Managed Services" [ref=e958] [cursor=pointer]:
+                      - /url: https://www.cygnet.one/services/application-managed-services/
+                  - listitem [ref=e959]:
+                    - link "Cybersecurity" [ref=e960] [cursor=pointer]:
+                      - /url: https://www.cygnet.one/services/cybersecurity/
+                  - listitem [ref=e961]:
+                    - link "Infrastructure Managed Services" [ref=e962] [cursor=pointer]:
+                      - /url: https://www.cygnet.one/services/infrastructure-management/
+                  - listitem [ref=e963]:
+                    - link "Governance, Risk Management & Compliance" [ref=e964] [cursor=pointer]:
+                      - /url: https://www.cygnet.one/services/governance-risk-management-compliance/
+              - listitem [ref=e965]:
+                - link "Cygnet TaxAssurance" [ref=e966] [cursor=pointer]:
+                  - /url: "#"
+                - list [ref=e967]:
+                  - listitem [ref=e968]:
+                    - link "TaxAssurance" [ref=e969] [cursor=pointer]:
+                      - /url: https://www.cygnet.one/services/taxassurance/
+                  - listitem [ref=e970]:
+                    - link "Tax Datalake" [ref=e971] [cursor=pointer]:
+                      - /url: https://www.cygnet.one/services/unified-tax-data-lake/
+                  - listitem [ref=e972]:
+                    - link "Tax Infrastructure" [ref=e973] [cursor=pointer]:
+                      - /url: https://www.cygnet.one/services/taxinfrastructure/
+          - listitem [ref=e974]:
+            - link "Solutions" [ref=e975] [cursor=pointer]:
+              - /url: javascript:void(0)
+            - list [ref=e976]:
+              - listitem [ref=e977]:
+                - link "HireAI" [ref=e978] [cursor=pointer]:
+                  - /url: https://www.cygnet.one/solutions/hireai/
+              - listitem [ref=e979]:
+                - link "Agent as a Service" [ref=e980] [cursor=pointer]:
+                  - /url: https://www.cygnet.one/solutions/agent-as-a-service/
+              - listitem [ref=e981]:
+                - link "AI-powered Voice Assistant" [ref=e982] [cursor=pointer]:
+                  - /url: https://www.cygnet.one/solutions/ai-powered-voice-assistant/
+              - listitem [ref=e983]:
+                - link "Generative AI Workshop" [ref=e984] [cursor=pointer]:
+                  - /url: https://www.cygnet.one/solutions/generative-ai-workshop/
+              - listitem [ref=e985]:
+                - link "TestingWhiz" [ref=e986] [cursor=pointer]:
+                  - /url: https://www.cygnet.one/solutions/testingwhiz/
+              - listitem [ref=e987]:
+                - link "VIPRE" [ref=e988] [cursor=pointer]:
+                  - /url: https://www.cygnet.one/solutions/vipre/
+          - listitem [ref=e989]:
+            - link "Resources" [ref=e990] [cursor=pointer]:
+              - /url: javascript:void(0)
+            - list [ref=e991]:
+              - listitem [ref=e992]:
+                - link "Blogs" [ref=e993] [cursor=pointer]:
+                  - /url: https://www.cygnet.one/blog/
+              - listitem [ref=e994]:
+                - link "Case Studies" [ref=e995] [cursor=pointer]:
+                  - /url: https://www.cygnet.one/client-success/
+              - listitem [ref=e996]:
+                - link "eBooks" [ref=e997] [cursor=pointer]:
+                  - /url: https://www.cygnet.one/ebooks/
+              - listitem [ref=e998]:
+                - link "Events" [ref=e999] [cursor=pointer]:
+                  - /url: https://www.cygnet.one/resources/events/
+              - listitem [ref=e1000]:
+                - link "On Demand Webinars" [ref=e1001] [cursor=pointer]:
+                  - /url: https://www.cygnet.one/resources/webinars/
+      - generic [ref=e1003]:
+        - heading "Our Global Presence" [level=2] [ref=e1004]
+        - generic [ref=e1005]:
+          - generic [ref=e1006]: INDIA
+          - paragraph
+          - list [ref=e1007]:
+            - listitem [ref=e1008]:
+              - link "Ahmedabad" [ref=e1009] [cursor=pointer]:
+                - /url: https://www.cygnet.one/contact-us/#india
+            - listitem [ref=e1010]:
+              - link "Mumbai" [ref=e1011] [cursor=pointer]:
+                - /url: https://www.cygnet.one/contact-us/#india
+            - listitem [ref=e1012]:
+              - link "Vadodara" [ref=e1013] [cursor=pointer]:
+                - /url: https://www.cygnet.one/contact-us/#india
+            - listitem [ref=e1014]:
+              - link "Pune" [ref=e1015] [cursor=pointer]:
+                - /url: https://www.cygnet.one/contact-us/#india
+        - generic [ref=e1016]:
+          - generic [ref=e1017]: GLOBAL
+          - paragraph
+          - list [ref=e1018]:
+            - listitem [ref=e1019]:
+              - link "USA" [ref=e1020] [cursor=pointer]:
+                - /url: https://www.cygnet.one/contact-us/#global
+            - listitem [ref=e1021]:
+              - link "UK" [ref=e1022] [cursor=pointer]:
+                - /url: https://www.cygnet.one/contact-us/#global
+            - listitem [ref=e1023]:
+              - link "UAE" [ref=e1024] [cursor=pointer]:
+                - /url: https://www.cygnet.one/contact-us/#global
+            - listitem [ref=e1025]:
+              - link "Belgium" [ref=e1026] [cursor=pointer]:
+                - /url: https://www.cygnet.one/contact-us/#global
+            - listitem [ref=e1027]:
+              - link "Oman" [ref=e1028] [cursor=pointer]:
+                - /url: https://www.cygnet.one/contact-us/#global
+            - listitem [ref=e1029]:
+              - link "Australia" [ref=e1030] [cursor=pointer]:
+                - /url: https://www.cygnet.one/contact-us/#global
+            - listitem [ref=e1031]:
+              - link "Malaysia" [ref=e1032] [cursor=pointer]:
+                - /url: https://www.cygnet.one/contact-us/#global
+            - listitem [ref=e1033]:
+              - link "South Africa" [ref=e1034] [cursor=pointer]:
+                - /url: https://www.cygnet.one/contact-us/#global
+            - listitem [ref=e1035]:
+              - link "Singapore" [ref=e1036] [cursor=pointer]:
+                - /url: https://www.cygnet.one/contact-us/#global
+      - generic [ref=e1040]:
+        - generic [ref=e1041]: © Copyright – 2026 Cygnet.One
+        - list [ref=e1044]:
+          - listitem [ref=e1045]:
+            - link "Terms of Use" [ref=e1046] [cursor=pointer]:
+              - /url: https://www.cygnet.one/terms-conditions/
+          - listitem [ref=e1047]:
+            - link "Privacy Policy" [ref=e1048] [cursor=pointer]:
+              - /url: https://www.cygnet.one/privacy-policy/
+          - listitem [ref=e1049]:
+            - link "Resources Hub" [ref=e1050] [cursor=pointer]:
+              - /url: https://www.cygnet.one/feeds/
+          - listitem [ref=e1051]:
+            - link "Contact Us" [ref=e1052] [cursor=pointer]:
+              - /url: https://www.cygnet.one/contact-us/
+  - dialog "Compliance by Hu-manity.co" [ref=e1053]:
+    - generic [ref=e1054]:
+      - generic [ref=e1055]: We use cookies to ensure that we give you the best experience on our website. If you continue to use this site we will assume that you are happy with it.
+      - generic [ref=e1056]:
+        - button "Ok" [ref=e1057] [cursor=pointer]
+        - button "No" [ref=e1058] [cursor=pointer]
+        - button "Privacy Policy" [ref=e1059] [cursor=pointer]
+      - button "No" [ref=e1060] [cursor=pointer]
+  - iframe [ref=e1063]:
+    - generic [ref=f1e6]:
+      - text: protected by
+      - strong [ref=f1e7]: reCAPTCHA
+  - generic [ref=e1064]:
+    - generic [ref=e1065]: "0"
+    - button [ref=e1067]
