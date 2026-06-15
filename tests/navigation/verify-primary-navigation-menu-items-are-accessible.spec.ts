@@ -1,9 +1,12 @@
 // spec: specs/cygnet-test-plan.md
 // seed: tests/seed.spec.ts
+ 
+
 
 import { test, expect } from '@playwright/test';
 
-test.describe('Navigation and Menu Operations', () => {
+test.describe
+('Navigation and Menu Operations', () => {
   test('Verify primary navigation menu items are accessible', async ({ page }) => {
     // 1. Load the Cygnet.one homepage
     await page.goto('https://www.cygnet.one/');
